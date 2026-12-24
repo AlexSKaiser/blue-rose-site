@@ -26,6 +26,12 @@ a { color: var(--cor-azul-claro); }
 .topo { text-align: center; padding-top: var(--espaco-14); padding-bottom: var(--espaco-10); }
 .topo img { width: 168px; height: 168px; border-radius: 50%; display: block; margin: 0 auto var(--espaco-6);
   box-shadow: 0 0 0 1px var(--linha), 0 12px 48px rgb(var(--cor-azul-rosa-rgb) / var(--opacidade-brilho)); }
+/* topo curto (23/12/2026): a dor e o e-mail na 1ª tela do celular */
+.topo.topo-curto { padding-top: 28px; padding-bottom: var(--espaco-8); }
+.topo-curto img { width: 84px; height: 84px; margin-bottom: var(--espaco-3); }
+.topo-curto .marca { margin-bottom: var(--espaco-2); }
+.topo-curto .sub { margin-bottom: var(--espaco-5); }
+.topo-curto .form-caixa, .topo-curto .indicacao { text-align: left; }
 .marca { font-family: var(--fonte-titulo); font-weight: 600; letter-spacing: 0.12em; font-size: 15px;
   color: var(--cor-azul-claro); margin: 0 0 var(--espaco-3); }
 h1 { font-family: var(--fonte-titulo); font-weight: 600; font-size: clamp(32px, 8.4vw, 56px); line-height: 1.05;

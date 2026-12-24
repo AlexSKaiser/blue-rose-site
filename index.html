@@ -13,12 +13,18 @@
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-  <header class="topo miolo">
-    <img src="img/rosa.jpg" alt="A rosa azul com uma coroa dourada, símbolo da Blue Rose" width="168" height="168">
+  <header class="topo topo-curto miolo" id="lista">
+    <img src="img/rosa.jpg" alt="A rosa azul com uma coroa dourada, símbolo da Blue Rose" width="84" height="84">
     <p class="marca">BLUE ROSE</p>
-    <h1>Construa o impossível.</h1>
-    <p class="sub"><b>Presente grátis: 7 noites pra acordar com energia.</b> Um passo pequeno por noite, com fonte em cada passo. Deixa o teu e-mail e recebe na hora.</p>
-    <a class="botao" href="#lista">Quero as 7 noites</a>
+    <h1>Dorme e acorda cansado?</h1>
+    <p class="sub"><b>7 noites, 1 passo pequeno por noite.</b> Grátis, com fonte em cada passo. Aparece logo depois que você envia.</p>
+    <div class="form-caixa" id="formulario"></div>
+    <div class="indicacao" id="indicacao" hidden>
+      <p><b>Conhece alguém que também vive cansado?</b> Manda este link. A pessoa recebe as 7 noites de graça.</p>
+      <p class="indicacao-link" data-link></p>
+      <button type="button" class="indicacao-botao" data-copiar>Compartilhar o meu link</button>
+    </div>
+    <p class="obs">Pra maiores de 18 anos. Seu e-mail nunca é vendido. <a href="privacidade.html">Política de Privacidade</a>.</p>
   </header>
 
   <main>
@@ -29,20 +35,7 @@
         <p>Em 1990, cientistas começaram a tentar. A primeira, de 2004, saiu meio roxa. Eles seguiram ajustando, como quem monta um quebra-cabeça.</p>
         <p>Em 2026, uma rosa azul-violeta, mais azul que a de 2004. O azul ainda não está perfeito, e eles continuam tentando.</p>
         <p class="virada">Com a gente é igual. Força, sono bom e cabeça no lugar não vêm de nascença. <span class="ouro">Vêm do que você repete todo dia.</span></p>
-      </div>
-    </section>
-
-    <section id="lista" aria-labelledby="t-lista">
-      <div class="miolo">
-        <h2 id="t-lista">Pega as 7 noites (grátis)</h2>
-        <p>Leva 1 minuto. As 7 noites aparecem logo depois que você envia, e você entra na lista da Blue Rose. Pode sair quando quiser.</p>
-        <div class="form-caixa" id="formulario"></div>
-        <div class="indicacao" id="indicacao" hidden>
-          <p><b>Depois de entrar, chame um amigo.</b> Ele também recebe as 7 noites de graça.</p>
-          <p class="indicacao-link" data-link></p>
-          <button type="button" class="indicacao-botao" data-copiar>Compartilhar o meu link</button>
-        </div>
-        <p class="obs">Lista para maiores de 18 anos. Seus dados ficam guardados com cuidado e nunca são vendidos. Leia a <a href="privacidade.html">Política de Privacidade</a>.</p>
+        <p>Construa o impossível.</p>
       </div>
     </section>
   </main>

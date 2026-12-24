@@ -16,7 +16,11 @@
     if (valor) repassar.set(k, valor.slice(0, 60));
   });
 
-  mostrarIndicacao(meu);
+  // O convite pra chamar um amigo só aparece depois que a pessoa entra (23/12/2026): o Tally avisa a página do envio.
+  window.addEventListener("message", function (e) {
+    if (e.origin !== "https://tally.so" || typeof e.data !== "string") return;
+    if (e.data.indexOf("Tally.FormSubmitted") !== -1) mostrarIndicacao(meu);
+  });
 
   var caixa = document.getElementById("formulario");
   var id = (window.BLUE_ROSE || {}).tallyFormId;
@@ -31,11 +35,10 @@
   // então ele se apoia no fundo do site (23/10/2026). Sem o tema, o texto do Tally é escuro e some (E043).
   iframe.setAttribute("data-tally-src", "https://tally.so/embed/" + encodeURIComponent(id) +
     "?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&" + repassar.toString());
-  iframe.setAttribute("title", "Formulário da lista de espera da Blue Rose");
-  iframe.setAttribute("loading", "lazy");
+  iframe.setAttribute("title", "Formulário das 7 noites da Blue Rose");
   iframe.style.width = "100%";
   iframe.style.border = "0";
-  iframe.height = "620";
+  iframe.height = "330";
   caixa.appendChild(iframe);
   var s = document.createElement("script");
   s.src = "https://tally.so/widgets/embed.js";
@@ -51,7 +54,7 @@
     return c;
   }
 
-  // O link de indicação aparece embaixo do formulário; depois de entrar, a pessoa manda pros amigos.
+  // O link de indicação aparece embaixo do formulário, só depois do envio; a pessoa manda pros amigos.
   function mostrarIndicacao(codigo) {
     var alvo = document.getElementById("indicacao");
     if (!alvo) return;
