@@ -11,13 +11,19 @@
   <link rel="icon" href="img/favicon.png">
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="noite.css">
 </head>
 <body>
-  <header class="topo topo-curto miolo" id="lista">
-    <img src="img/rosa.jpg" alt="A rosa azul com uma coroa dourada, símbolo da Blue Rose" width="84" height="84">
-    <p class="marca">BLUE ROSE</p>
-    <h1>Dorme e acorda cansado?</h1>
-    <p class="sub"><b>7 noites, 1 passo pequeno por noite.</b> Grátis, com fonte em cada passo. Aparece logo depois que você envia.</p>
+  <div class="largura barra">
+    <img src="img/rosa.jpg" alt="" width="36" height="36">
+    <span>Blue Rose</span>
+  </div>
+  <header class="largura abertura" id="lista">
+    <div>
+      <h1>Dorme e acorda cansado?</h1>
+      <p class="chamada">7 noites, 1 passo pequeno por noite. Grátis, com fonte em cada passo. Aparece logo depois que você envia.</p>
+    </div>
+    <div>
     <div class="form-caixa" id="formulario"></div>
     <div class="indicacao" id="indicacao" hidden>
       <p><b>Conhece alguém que também vive cansado?</b> Manda este link. A pessoa recebe as 7 noites de graça.</p>
@@ -25,23 +31,39 @@
       <button type="button" class="indicacao-botao" data-copiar>Compartilhar o meu link</button>
     </div>
     <p class="obs">Pra maiores de 18 anos. Seu e-mail nunca é vendido. <a href="privacidade.html">Política de Privacidade</a>.</p>
+    </div>
   </header>
 
   <main>
-    <section class="manifesto" aria-labelledby="t-manifesto">
-      <div class="miolo">
-        <h2 id="t-manifesto">A rosa azul</h2>
-        <p>A rosa azul não existe na natureza. Por muito tempo, pareceu impossível.</p>
-        <p>Em 1990, cientistas começaram a tentar. A primeira, de 2004, saiu meio roxa. Eles seguiram ajustando, como quem monta um quebra-cabeça.</p>
-        <p>Em 2026, uma rosa azul-violeta, mais azul que a de 2004. O azul ainda não está perfeito, e eles continuam tentando.</p>
-        <p class="virada">Com a gente é igual. Força, sono bom e cabeça no lugar não vêm de nascença. <span class="ouro">Vêm do que você repete todo dia.</span></p>
-        <p>Construa o impossível.</p>
+    <div class="largura noites-titulo"><h2>Um passo por noite, até a manhã.</h2></div>
+    <ol class="noites">
+      <li><div class="largura"><span class="quando">Noite 1</span><h3>Escolhe a hora de acordar</h3></div></li>
+      <li><div class="largura"><span class="quando">Noite 2</span><h3>A luz antes da tela</h3></div></li>
+      <li><div class="largura"><span class="quando">Noite 3</span><h3>O celular dorme longe</h3></div></li>
+      <li><div class="largura"><span class="quando">Noite 4</span><h3>Quarto fresco</h3></div></li>
+      <li><div class="largura"><span class="quando">Noite 5</span><h3>Quarto quieto e escuro</h3></div></li>
+      <li><div class="largura"><span class="quando">Noite 6</span><h3>A última dose longe da cama</h3></div></li>
+      <li><div class="largura"><span class="quando">Noite 7</span><h3>Olha o teu placar</h3></div></li>
+    </ol>
+    <div class="manha">
+      <div class="largura">
+        <a class="botao" href="#lista">Quero as 7 noites</a>
+        <section class="historia" aria-labelledby="t-manifesto">
+          <img src="img/rosa.jpg" alt="A rosa azul com uma coroa dourada, símbolo da Blue Rose" width="720" height="720" loading="lazy">
+          <div>
+            <h2 id="t-manifesto">A rosa azul não existe na natureza.</h2>
+            <p>Por muito tempo, pareceu impossível. Em 1990, cientistas começaram a tentar. A primeira, de 2004, saiu meio roxa. Eles seguiram ajustando, como quem monta um quebra-cabeça.</p>
+            <p>Em 2026, uma rosa azul-violeta, mais azul que a de 2004. O azul ainda não está perfeito, e eles continuam tentando.</p>
+            <p class="fecho">Com a gente é igual. Força, sono bom e cabeça no lugar não vêm de nascença. Vêm do que você repete todo dia.</p>
+            <p>Construa o impossível.</p>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer>
-    <div class="miolo">
+  <footer class="rodape">
+    <div class="largura">
       <p class="aviso">Conteúdo educativo, não substitui orientação de profissional de saúde. <a href="aviso-medico.html">Aviso médico</a></p>
       <nav aria-label="Textos legais">
         <a href="privacidade.html">Política de Privacidade</a>

@@ -1,0 +1,61 @@
+/* Página da lista e das 7 noites: a página começa de noite e termina de manhã.
+   Só tokens da marca (tokens.css). Carrega depois de estilo.css, que continua valendo pras páginas legais. */
+body { background: var(--cor-azul-noite); }
+.largura { max-width: 1080px; margin: 0 auto; padding-left: var(--espaco-5); padding-right: var(--espaco-5); }
+:focus-visible { outline: 3px solid var(--cor-azul-suave); outline-offset: 3px; }
+
+.barra { display: flex; align-items: center; gap: var(--espaco-3); padding-top: var(--espaco-5); }
+.barra img { width: 36px; height: 36px; border-radius: 50%; }
+.barra span { font-family: var(--fonte-titulo); font-weight: 600; font-size: 22px; }
+
+.abertura { padding-top: var(--espaco-8); padding-bottom: var(--espaco-10); }
+.abertura h1 { font-size: clamp(44px, 12.5vw, 92px); line-height: 0.95; letter-spacing: -0.015em; margin: 0 0 var(--espaco-4); text-wrap: balance; }
+.abertura .chamada { font-size: 18px; line-height: 1.5; max-width: 34ch; margin: 0; color: var(--texto-secundario); }
+.abertura .form-caixa { background: none; border: 0; border-radius: 0; padding: 0; margin-top: var(--espaco-6); }
+.abertura .obs { margin: var(--espaco-3) 0 0; text-align: left; font-size: 14px; }
+.abertura .indicacao { border-style: solid; }
+
+.noites-titulo { padding-top: var(--espaco-10); padding-bottom: var(--espaco-8); }
+.noites-titulo h2, .historia h2 { font-size: clamp(34px, 6vw, 54px); line-height: 1.05; margin: 0; text-wrap: balance; }
+
+/* as 7 noites: uma faixa por noite, clareando até a manhã */
+.noites { list-style: none; margin: 0; padding: 0; }
+.noites li { padding: var(--espaco-6) 0; background: var(--faixa); color: var(--tinta); }
+.noites .largura { display: grid; gap: var(--espaco-1) var(--espaco-10); }
+.noites .quando { font-size: 15px; font-weight: 600; }
+.noites h3 { font-family: var(--fonte-titulo); font-weight: 600; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.08; margin: 0; }
+.noites p { margin: var(--espaco-2) 0 0; max-width: 60ch; }
+.noites .fonte { font-size: 14px; }
+.noites a { color: inherit; }
+.noites li:nth-child(1) { --faixa: var(--cor-azul-noite); --tinta: var(--cor-branco-quebrado); }
+.noites li:nth-child(2) { --faixa: var(--cor-azul-profundo); --tinta: var(--cor-branco-quebrado); }
+.noites li:nth-child(3) { --faixa: var(--cor-superficie-cartao-2); --tinta: var(--cor-branco-quebrado); }
+.noites li:nth-child(4) { --faixa: var(--cor-superficie-linha); --tinta: var(--cor-branco-quebrado); }
+.noites li:nth-child(5) { --faixa: var(--cor-azul-suave); --tinta: var(--cor-azul-noite); }
+.noites li:nth-child(6) { --faixa: var(--cor-azul-claro); --tinta: var(--cor-azul-noite); }
+.noites li:nth-child(7) { --faixa: var(--cor-branco-quebrado); --tinta: var(--cor-azul-noite); }
+
+.manha { background: var(--cor-branco-quebrado); color: var(--cor-azul-noite); padding: var(--espaco-6) 0 var(--espaco-14); }
+.manha a { color: var(--cor-azul-profundo); }
+.manha .botao { display: inline-block; background: var(--cor-azul-profundo); color: var(--cor-branco-quebrado); text-decoration: none;
+  font-weight: 700; padding: var(--espaco-4) var(--espaco-6); border-radius: var(--raio-pequeno); }
+.manha .botao:hover { background: var(--cor-superficie-cartao-2); }
+.historia { display: grid; gap: var(--espaco-8); padding-top: var(--espaco-14); }
+.historia img { width: 100%; height: auto; display: block; }
+.historia p { max-width: 54ch; margin: var(--espaco-4) 0 0; }
+.historia .fecho { font-family: var(--fonte-titulo); font-weight: 600; font-size: 27px; line-height: 1.25; }
+
+.rodape { border: 0; padding-top: var(--espaco-10); background: var(--cor-azul-noite); }
+.rodape .aviso { border: 0; padding: 0; max-width: 64ch; }
+
+@media (min-width: 860px) {
+  .abertura { display: grid; grid-template-columns: 1.15fr 1fr; gap: 0 72px; align-items: center; padding-top: 72px; padding-bottom: 88px; }
+  .abertura .chamada { font-size: 21px; }
+  .abertura .form-caixa { margin-top: 0; }
+  .noites .largura { grid-template-columns: 120px 1fr; align-items: baseline; }
+  .noites .texto-noite { grid-column: 2; }
+  .historia { grid-template-columns: 1fr 1.15fr; gap: 72px; align-items: center; }
+}
+/* o formulário do Tally tem 8px de margem própria; a linha de estilo.css entre seções não entra aqui */
+.abertura .form-caixa iframe { display: block; width: calc(100% + 16px) !important; margin: 0 -8px; }
+.manha section { border: 0; }
